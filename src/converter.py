@@ -34,16 +34,14 @@ def get_articles(path):
         for post in posts:
             if not os.path.isdir(post):
                 continue
-            key = ""
             date = os.path.basename(dir)
-            key += date
             title = os.path.basename(post)
             title = title.split('-')[1:]
             title = " ".join(title)
-            key = os.path.join(key, title)
             content_path = os.path.join(post, os.path.basename(post))
             content_path = "".join([content_path, ".md"])
             article = Article(date, title, content_path)
+            key = os.path.join(date, title)
             articles[key] = article
     
     return articles
