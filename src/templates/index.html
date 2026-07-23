@@ -7,8 +7,8 @@
     {% for key, article in blog.items() %}
         <div class="ArticleEntry">
             <li>
-                <h2> {{article.date}} </h2>
-                <h2> {{article.title}} </h2>
+                <h2> {{ article.date }} </h2>
+                <a href="{{ url_for('page', date=article.date, ident=article.title) }}"> <h2> {{ article.title }} </h2> </a>
             </li>
         </div>
     {% endfor %}
