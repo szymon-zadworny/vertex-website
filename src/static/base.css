@@ -1,0 +1,44 @@
+body {
+  font:18px sans-serif;
+  height: 100%;
+  background: #c1becd;
+  color: #7e4545;
+  line-height: 1.4;
+}
+
+h1 {
+	font-size:138.5%;
+}
+
+h2 {
+	font-size:123.1%;
+}
+
+h3 {
+	font-size:108%;
+}
+
+body, p, dl, dt, dd, ul, ol, li, h1, h2, h3 {
+  margin: auto;
+  width: 60%;
+  padding: 0;
+}
+
+h1, h2, h3, p {
+	margin:10px;
+}
+
+ol, ul ,dl {
+	margin-left:0px;
+}
+
+img {vertical-align: top;}
+
+a {
+  color: black;
+  font-weight: bold;
+}
+
+a:hover {
+  color: rgb(164, 15, 89);
+}
